@@ -1,0 +1,30 @@
+<html lang = "id">
+    <head>
+        <meta charset="UTF-8">
+        <title> Data Tinggi Badan</title>
+    </head>
+    <body>
+        <h2> Data tinggi Badan yang di urutkan</h2>
+        <div id="hasil"></div>
+        <script >
+            let siswa = [
+                 {nama:"Rose", nilai:"178 cm"},
+                 {nama:"Magnolia", nilai:"153 cm"},
+                 {nama:"Daisy", nilai:"165 cm"},
+                 {nama:"Jasmine", nilai:"161 cm"},
+                 {nama:"Violet", nilai:"159 cm"}
+            ];
+
+            siswa.sort((a,b) => a.nama.localeCompare(b.nama));
+            
+
+            let hasilHTML = "";
+            siswa.forEach(item=> { hasilHTML += `${item.nama} : ${item.nilai} cm <br>`;
+
+            });
+
+            document.getElementById("hasil").innerHTML = hasilHTML;
+        
+            </script>
+    </body>
+</html>
